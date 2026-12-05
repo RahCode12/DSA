@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-bool Prime_Check(int n){
+bool Prime_Check(int long long n){
     if(n==1 || n==2 || n==3){
         return true;
     }
@@ -17,7 +17,7 @@ bool Prime_Check(int n){
     return true;
 }
 int main() {
-    int n{};
+    int long long  n{};
     cout<<"Enter n:" ;
     cin>>n;
     int out = Prime_Check(n);
