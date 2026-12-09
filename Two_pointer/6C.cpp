@@ -12,19 +12,23 @@ int main() {
         cin>>hash;
         List.push_back(hash);
     }
+    int b = 0;
+    int a =0;
     int left = 0;
     int right = n-1;
     int left_time = List[left];
     int right_time =List[right];
-    while(left!=(right-1)){
-        if(left_time>right_time){
-            right_time += List[--right];
+    while (left=<right){
+        cout<<left_time<<" "<<right_time<<endl;
+        if(left_time<right_time){
+            left_time += List[++left];
+            a++;
         }
         else{
-            left_time += List[++left];
+            right_time += List[--right];
+            b++;
         }
     }
-    cout<<left+1<<" "<<n-right;
+    cout<<a<<" "<<b;
     
-    return 0;
 }
