@@ -23,6 +23,5 @@ int main() {
         prefix[current] = 1;
     }
 
-    cout<<count;
     return 0;
 }
